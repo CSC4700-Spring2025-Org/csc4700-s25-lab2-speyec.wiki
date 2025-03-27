@@ -1,0 +1,3 @@
+I created a new Java project within the repo in VsCode.I then created a new Java class called CurrencyConverter. I then committed the skeleton to Git from the VsCode command line terminal. I then pushed the changes to origin main and then I created a dev branch. I then created a print statement that said "Hello CurrencyConverter" and then committed the changes to the local dev branch. I then pushed the changes to the origin dev branch and then created a pull request. And then I created a merge between main and dev branches.
+
+I learned how to commit to the local dev branch and then how to push the the origin dev branch. 
